@@ -41,6 +41,11 @@
 					}
 				}
 			}
+		},
+		"blocks": {
+			"core/button": {
+				"border": { "radius": "6px" }
+			}
 		}
 	}
 }

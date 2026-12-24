@@ -23,7 +23,7 @@ Each variation is a file in `styles/`. It sets Ipsum's six colours by role, so c
 
 These are Twenty Twenty-Five's slugs too: Ipsum took them in core r65224 (2026-11-03, WordPress 7.2-beta4); before, `theme-1` to `theme-6`. Prow 0.2.0 follows. A Windrose Prow theme on a parent with other colour names (Metis: `theme-1` to `theme-12`) maps them.
 
-Fonts: Archivo (headings, 600) and Inter (text), both Ipsum's. Buttons: Night sea, Teal on hover, 6 px corners.
+Fonts: Archivo (headings, 600) and Inter (text), both Ipsum's. Buttons: Night sea, Teal on hover, 6 px corners (set for buttons in general and for the Button block, whose corners Ipsum sets apart at 10 px).
 
 What a variation can hold: anything `theme.json` holds (colours, gradients, duotone, fonts, sizes, spacing, widths, shadows, borders, element and block styles, custom CSS). Not templates, parts, patterns or code. A variation that brings its own font files needs them in the theme; a child's `fontFamilies` list replaces Ipsum's (it does not add to it), so such a theme lists Ipsum's fonts again.
 

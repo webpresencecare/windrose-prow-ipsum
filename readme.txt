@@ -3,7 +3,7 @@ Contributors: patricia70
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.3.0
+Stable tag: 0.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -32,6 +32,10 @@ Security: please report vulnerabilities privately through GitHub: https://github
 Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI coding assistant: I design each feature, test it on real sites and review every release, and every commit written with Claude says so. Independent reviews are welcome on GitHub.
 
 == Changelog ==
+
+= 0.3.1 =
+* Open Sea: Button blocks have their 6 px corners again. Ipsum, as released with WordPress 7.2, gives the Button block corners of its own (10 px), which won over the variation's; Open Sea now sets its corners for the Button block too. Sites that chose Open Sea choose it again to get the change.
+* readme.txt: how to report a security problem privately.
 
 = 0.3.0 =
 * New name: Windrose Prow for Ipsum, folder windrose-prow-ipsum (was Windrose Prow, windrose-prow). Nothing else changes. A site on the old folder activates this theme and chooses its style again, or keeps its saved styles by moving them to the new folder name.
