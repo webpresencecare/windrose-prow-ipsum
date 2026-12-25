@@ -33,7 +33,7 @@ To add a variation: a new `styles/<name>.json` (same palette slugs), then a rele
 
 ## Development
 
-- Tests: Playwright (`tests/e2e/prow.spec.mjs`) on a WordPress network with WP-CLI, Ipsum and this theme installed (environment variable `WINDROSE_E2E_HOST`, the network's host, default `localhost`), on a throwaway site `/prow-e2e/`, deleted at the end: the variation is listed, applied in the Site Editor, colours and fonts checked on the front end, no request to another host, axe (WCAG 2.2 AA), Arabic right to left. Set `PROW_SCREENSHOT=<path>` to save the 1200 × 900 screenshot.
+- Tests: Playwright (`tests/e2e/prow.spec.mjs`) on a WordPress network with WP-CLI, Ipsum and this theme installed (environment variables `WINDROSE_E2E_HOST`, the network's host, default `localhost`; `WINDROSE_E2E_WP_PATH`, the WordPress folder: without it WP-CLI finds WordPress from the folder the test runs in, and the test asks it for the folder), on a throwaway site `/prow-e2e/`, deleted at the end: the variation is listed, applied in the Site Editor, colours and fonts checked on the front end, no request to another host, axe (WCAG 2.2 AA), Arabic right to left. Set `PROW_SCREENSHOT=<path>` to save the 1200 × 900 screenshot.
 - CI (`.github/workflows/ci.yml`): variations against core's theme.json schema, theme header, zip build. Release (`release.yml`): tag `vX.Y.Z` builds `windrose-prow-ipsum.zip` (`bin/build-zip.sh`).
 
 ## Status
