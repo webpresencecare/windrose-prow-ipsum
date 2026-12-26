@@ -3,7 +3,7 @@ Contributors: patricia70
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.3.3
+Stable tag: 0.3.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -32,6 +32,9 @@ Security: please report vulnerabilities privately through GitHub: https://github
 Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI coding assistant: I design each feature, test it on real sites and review every release, and every commit written with Claude says so. Independent reviews are welcome on GitHub.
 
 == Changelog ==
+
+= 0.3.4 =
+* French translation (fr_FR) of the theme's name and description and of the names of its styles and colors, in the release zip. No change in behavior.
 
 = 0.3.3 =
 * The release zip now holds a translations template (languages/windrose-prow-ipsum.pot): the theme's name and description, and the names of its styles and colors. WordPress loads translations placed in that folder itself.
