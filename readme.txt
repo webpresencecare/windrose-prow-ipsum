@@ -3,7 +3,7 @@ Contributors: patricia70
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 8.4
-Stable tag: 0.3.1
+Stable tag: 0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -11,7 +11,7 @@ A thin child of Ipsum for the Windrose Suite, with style variations.
 
 == Description ==
 
-Windrose Prow for Ipsum keeps Ipsum's templates, template parts, patterns and fonts, and adds style variations. Each variation sets Ipsum's six colours (base, contrast, accent-1, accent-3, accent-5, accent-6, the names Ipsum shares with Twenty Twenty-Five, so content and patterns made for Ipsum keep working) and the fonts. Choose one in Appearance, Editor, Styles, Browse styles.
+Windrose Prow for Ipsum keeps Ipsum's templates, template parts, patterns and fonts, and adds style variations. Each variation sets Ipsum's six colors (base, contrast, accent-1, accent-3, accent-5, accent-6, the names Ipsum shares with Twenty Twenty-Five, so content and patterns made for Ipsum keep working) and the fonts. Choose one in Appearance, Editor, Styles, Browse styles.
 
 Variation: Open Sea (deep water blue on foam white, a teal accent; Archivo headings, Inter text).
 
@@ -33,6 +33,11 @@ Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI co
 
 == Changelog ==
 
+= 0.3.2 =
+* No change in behavior: Open Sea is as it was, and sites need not choose it again.
+* A new screenshot: the theme with the Open Sea variation and WordPress's default content.
+* readme.txt: Ipsum's copyright line as Ipsum states it, and what the screenshot shows.
+
 = 0.3.1 =
 * Open Sea: Button blocks have their 6 px corners again. Ipsum, as released with WordPress 7.2, gives the Button block corners of its own (10 px), which won over the variation's; Open Sea now sets its corners for the Button block too. Sites that chose Open Sea choose it again to get the change.
 * readme.txt: how to report a security problem privately.
@@ -41,7 +46,7 @@ Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI co
 * New name: Windrose Prow for Ipsum, folder windrose-prow-ipsum (was Windrose Prow, windrose-prow). Nothing else changes. A site on the old folder activates this theme and chooses its style again, or keeps its saved styles by moving them to the new folder name.
 
 = 0.2.0 =
-* Ipsum's new colour names (WordPress 7.2-beta4): Open Sea sets base, contrast, accent-1, accent-3, accent-5 and accent-6 (were theme-1 to theme-6). Sites that chose Open Sea before choose it again.
+* Ipsum's new color names (WordPress 7.2-beta4): Open Sea sets base, contrast, accent-1, accent-3, accent-5 and accent-6 (were theme-1 to theme-6). Sites that chose Open Sea before choose it again.
 
 = 0.1.0 =
 * First version: child of Ipsum, style variation Open Sea.
@@ -51,6 +56,6 @@ Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI co
 Windrose Prow for Ipsum, (C) 2026 Patricia BT.
 Windrose Prow for Ipsum is distributed under the terms of the GNU GPL v2 or later.
 
-Windrose Prow for Ipsum is a child theme of Ipsum, (C) the WordPress team, GPLv2 or later. Its fonts are Ipsum's, loaded from Ipsum's folder.
+Windrose Prow for Ipsum is a child theme of Ipsum, (C) 2026 WordPress.org and contributors, GPLv2 or later. Its fonts are Ipsum's, loaded from Ipsum's folder.
 
-Screenshot: made from the theme with the Open Sea variation, GPLv2 or later.
+Screenshot: the theme with the Open Sea variation, showing WordPress's default content and no image. GPLv2 or later.

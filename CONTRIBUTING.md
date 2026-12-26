@@ -15,12 +15,13 @@ Thank you for looking. Windrose Prow for Ipsum is part of [the Windrose Suite](h
 
 Please open an issue first, so we can agree on the approach. Then:
 
-- Target WordPress 7.2+ and PHP 8.4+.
-- Never modify WordPress core or third-party plugins: hooks, filters and public APIs only.
-- Follow the naming conventions (prefix `windrose`, `Windrose\<Name>` namespace, `windrose-<name>` text domain).
-- All user-facing strings translatable, US English, `sprintf` with numbered placeholders and `/* translators: */` comments.
-- No external request without the site owner's opt-in; no telemetry; no custom tables.
-- Check capabilities on the target site for every cross-site action; nonces; sanitize input, escape output.
+- Target WordPress 7.2+ and Ipsum as WordPress 7.2 ships it.
+- Never modify WordPress core or Ipsum, and do not copy Ipsum's files here: a child theme adds to its parent.
+- The theme is `style.css` and `styles/*.json`. No PHP, no `theme.json`, no templates, template parts or patterns of its own unless a change cannot be made without one: say why in the issue.
+- A style variation is one file `styles/<name>.json` that core's theme.json schema accepts (CI checks it), with a `title` and Ipsum's six palette slugs (`base`, `contrast`, `accent-1`, `accent-3`, `accent-5`, `accent-6`), each in the role [README.md](README.md) gives it. Settings and presets first, custom CSS last.
+- Colors must be readable: 4.5 to 1 or more between text and its background (WCAG 2.2 AA), for links and for buttons in their hover and focus states too.
+- Names people see (a variation's `title`, the names of its colors) in US English. WordPress translates them with the theme's text domain, `windrose-prow-ipsum`.
+- No request to another server: fonts are Ipsum's or files in the theme, never loaded from a font service.
 
 ## Checks
 

@@ -34,7 +34,7 @@ test.beforeAll( () => {
 	if ( wpNetwork( 'site', 'list', '--field=path' ).split( '\n' ).includes( `/${ SLUG }/` ) ) {
 		wpNetwork( 'site', 'delete', `--slug=${ SLUG }`, '--yes' );
 	}
-	siteId = wpNetwork( 'site', 'create', `--slug=${ SLUG }`, '--title=Prow e2e', '--email=prow-e2e@example.com', '--porcelain' );
+	siteId = wpNetwork( 'site', 'create', `--slug=${ SLUG }`, '--title=Prow e2e', '--porcelain' );
 	wp( 'theme', 'enable', 'windrose-prow-ipsum' );
 	wp( 'theme', 'activate', 'windrose-prow-ipsum' );
 } );
@@ -106,6 +106,15 @@ for ( const v of VARIATIONS ) {
 			.analyze();
 		expect( axe.violations.map( ( x ) => `${ x.id }: ${ x.nodes.map( ( n ) => n.target ).join( ', ' ) }` ) ).toEqual( [] );
 		if ( 'Open Sea' === v.title && process.env.PROW_SCREENSHOT ) {
+			// The theme's screenshot: WordPress's default first post under a neutral site title.
+			wp( 'option', 'update', 'blogname', 'Windrose Prow' );
+			wp(
+				'post',
+				'update',
+				'1',
+				'--post_content=<!-- wp:paragraph --><p>Welcome to WordPress. This is your first post. Edit or delete it, then start writing!</p><!-- /wp:paragraph -->'
+			);
+			await front.reload();
 			await front.setViewportSize( { width: 1200, height: 900 } );
 			await front.screenshot( { path: process.env.PROW_SCREENSHOT } );
 		}
@@ -113,7 +122,7 @@ for ( const v of VARIATIONS ) {
 	} );
 }
 
-test( 'right to left (Arabic): page is rtl, fonts and colours unchanged', async ( { browser } ) => {
+test( 'right to left (Arabic): page is rtl, fonts and colors unchanged', async ( { browser } ) => {
 	wp( 'option', 'update', 'WPLANG', 'ar' );
 	try {
 		const visitor = await browser.newContext( { storageState: { cookies: [], origins: [] }, ignoreHTTPSErrors: true } );
