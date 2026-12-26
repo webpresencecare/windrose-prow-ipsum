@@ -1,0 +1,75 @@
+# Copyright (C) 2026 Patricia BT
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-26T09:34:12+01:00\n"
+"Project-Id-Version: Windrose Prow for Ipsum 0.3.3\n"
+"Report-Msgid-Bugs-To: https://github.com/webpresencecare/windrose-prow-ipsum/issues\n"
+"X-Domain: windrose-prow-ipsum\n"
+"X-Generator: WP-CLI 3.1.0-alpha-909b036\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Windrose Prow for Ipsum"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://www.webpresencecare.com/themes"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "A thin child of Ipsum for the Windrose Suite: Ipsum's templates, patterns and fonts, plus style variations that set colors and fonts in one place."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Patricia BT"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://patriciabt.com"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Style variation name"
+msgid "Open Sea"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Foam"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Deep water"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Teal"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Night sea"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Mist"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Line"
+msgstr ""
